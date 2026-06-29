@@ -173,10 +173,7 @@ statsmodels>=0.14
 
 ## Connect
 
-**LinkedIn:** [Your LinkedIn URL]  
-**Portfolio:** [Your Portfolio URL]  
-**Email:** [Your Email]
+**LinkedIn:** [https://www.linkedin.com/in/pranav-rai-8a7037336/]   
+**Email:** [prai89942@gmail.com]
 
-## License
 
-MIT
